@@ -348,7 +348,7 @@ function navButtons(){
 function renderCard(){
   const item=ALL[current];
   const card=el("card");
-  if(isFrame(item)){
+  if(isFrame(current)){
     card.innerHTML=`
       <div class="cardTop"><span class="stepCounter">${T("Framing","Cadrage")} · ${current+1}/${ALL.length}</span><span class="stepKeyBadge">${item.code}</span></div>
       <h2 class="stepTitle">${esc(lang==="en"?item.qEN:item.qFR)}</h2>
